@@ -1,4 +1,16 @@
-# 每日功课追踪器 - 云端存储设置指南
+# 每日功课追踪器
+
+## 🌐 在线访问
+
+**GitHub Pages**: [https://muxin2026.github.io/daily-task-tracker/](https://muxin2026.github.io/daily-task-tracker/)
+
+> ⚠️ **注意**: 如果无法访问,请在 GitHub 仓库设置中启用 Pages 功能:
+> 1. 访问 [Settings > Pages](https://github.com/muxin2026/daily-task-tracker/settings/pages)
+> 2. Source 选择 "Deploy from a branch"
+> 3. Branch 选择 "main" + "/ (root)"
+> 4. 点击 Save,等待 2-5 分钟即可访问
+
+---
 
 ## 功能说明
 
